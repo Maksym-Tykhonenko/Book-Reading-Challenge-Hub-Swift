@@ -1,0 +1,60 @@
+workflows:
+  ios-native:
+    name: Book Reading Challenge Hub
+    max_build_duration: 120
+    instance_type: mac_mini_m4
+    integrations:
+      app_store_connect: "Book Reading Challenge Hub"
+
+    environment:
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.AnnetteWallace.BookReadingChallengeHub
+      vars:
+        BUNDLE_ID: "com.AnnetteWallace.BookReadingChallengeHub"
+        XCODE_PROJECT: "BookReadingChallengeHub.xcodeproj"
+        XCODE_SCHEME: "BookReadingChallengeHub"
+
+    scripts:
+      - name: Apply App Store provisioning profiles
+        script: xcode-project use-profiles
+
+      - name: Build signed IPA
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+
+          apps="$(app-store-connect apps list \
+            --bundle-id-identifier "$BUNDLE_ID" --strict-match-identifier --json)"
+          app_id="$(jq -er --arg bundle_id "$BUNDLE_ID" \
+            'map(select(.attributes.bundleId == $bundle_id)) | if length == 1 then .[0].id else empty end' \
+            <<< "$apps")" || {
+            printf 'Create or grant access to the App Store Connect app for %s.\n' "$BUNDLE_ID" >&2
+            exit 1
+          }
+
+          latest_build="$(app-store-connect get-latest-build-number "$app_id" --platform IOS --all-versions)"
+          case "$latest_build" in
+            ''|None|null) latest_build=0 ;;
+            *[!0-9]*) printf '%s\n' 'App Store Connect did not return an integer build number.' >&2; exit 1 ;;
+          esac
+          next_build=$((10#$latest_build + 1))
+          printf 'Archiving build %s.\n' "$next_build"
+
+          xcode-project build-ipa \
+            --project "$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME" \
+            --config Release \
+            --archive-xcargs "COMPILER_INDEX_STORE_ENABLE=NO CURRENT_PROJECT_VERSION=$next_build"
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/xcarchive/**/*.dSYM
+      - /tmp/xcodebuild_logs/*.log
+
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false

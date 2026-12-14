@@ -1,0 +1,911 @@
+[
+  {
+    "id": "Pages-0",
+    "category": "Pages",
+    "title": "Read 10 pages of your current book",
+    "difficulty": "Easy",
+    "estimate": "Est. 12–17 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 10,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-1",
+    "category": "Pages",
+    "title": "Read 20 pages tonight",
+    "difficulty": "Easy",
+    "estimate": "Est. 24–34 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 20,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-2",
+    "category": "Pages",
+    "title": "Read 30 pages today",
+    "difficulty": "Medium",
+    "estimate": "Est. 36–51 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 30,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-3",
+    "category": "Pages",
+    "title": "Finish one chapter",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-4",
+    "category": "Pages",
+    "title": "Read two chapters today",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-5",
+    "category": "Pages",
+    "title": "Read 15 pages before bed",
+    "difficulty": "Easy",
+    "estimate": "Est. 18–26 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 15,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-6",
+    "category": "Pages",
+    "title": "Read 5 pages with your morning tea",
+    "difficulty": "Easy",
+    "estimate": "Est. 6–9 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 5,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-7",
+    "category": "Pages",
+    "title": "Read 25 pages without checking your phone",
+    "difficulty": "Easy",
+    "estimate": "Est. 30–43 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 25,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-8",
+    "category": "Pages",
+    "title": "Read the next 12 pages slowly",
+    "difficulty": "Easy",
+    "estimate": "Est. 14–20 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 12,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Pages-9",
+    "category": "Pages",
+    "title": "Read 40 pages this afternoon",
+    "difficulty": "Medium",
+    "estimate": "Est. 48–68 min",
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "pages": 40,
+    "tags": ["pages"]
+  },
+  {
+    "id": "Time-0",
+    "category": "Time",
+    "title": "Read for 10 minutes",
+    "difficulty": "Easy",
+    "estimate": "10 min",
+    "seconds": 600,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-1",
+    "category": "Time",
+    "title": "Read for 20 minutes without distractions",
+    "difficulty": "Easy",
+    "estimate": "20 min",
+    "seconds": 1200,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-2",
+    "category": "Time",
+    "title": "Complete a 30-minute reading session",
+    "difficulty": "Medium",
+    "estimate": "30 min",
+    "seconds": 1800,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-3",
+    "category": "Time",
+    "title": "Spend 45 minutes with your book today",
+    "difficulty": "Medium",
+    "estimate": "45 min",
+    "seconds": 2700,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-4",
+    "category": "Time",
+    "title": "Read for 15 minutes before breakfast",
+    "difficulty": "Easy",
+    "estimate": "15 min",
+    "seconds": 900,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-5",
+    "category": "Time",
+    "title": "Enjoy a quiet 5-minute read",
+    "difficulty": "Easy",
+    "estimate": "5 min",
+    "seconds": 300,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-6",
+    "category": "Time",
+    "title": "Read for 25 minutes in your favorite chair",
+    "difficulty": "Easy",
+    "estimate": "25 min",
+    "seconds": 1500,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Time-7",
+    "category": "Time",
+    "title": "Set aside 40 minutes for reading",
+    "difficulty": "Medium",
+    "estimate": "40 min",
+    "seconds": 2400,
+    "packs": ["Quick Challenges", "Reading Habit"],
+    "tags": ["time"]
+  },
+  {
+    "id": "Genre-0",
+    "category": "Genre",
+    "title": "Read a fantasy book",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-1",
+    "category": "Genre",
+    "title": "Try a mystery book",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-2",
+    "category": "Genre",
+    "title": "Read science fiction",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-3",
+    "category": "Genre",
+    "title": "Choose historical fiction",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-4",
+    "category": "Genre",
+    "title": "Try a biography",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-5",
+    "category": "Genre",
+    "title": "Read classic literature",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-6",
+    "category": "Genre",
+    "title": "Choose a genre you rarely read",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-7",
+    "category": "Genre",
+    "title": "Explore a book about travel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-8",
+    "category": "Genre",
+    "title": "Read a humorous story",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-9",
+    "category": "Genre",
+    "title": "Discover a work of philosophy",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-10",
+    "category": "Genre",
+    "title": "Try a contemporary novel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-11",
+    "category": "Genre",
+    "title": "Read an adventure story",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-12",
+    "category": "Genre",
+    "title": "Explore a science book",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-13",
+    "category": "Genre",
+    "title": "Try a thriller",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-14",
+    "category": "Genre",
+    "title": "Read a romance",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-15",
+    "category": "Genre",
+    "title": "Explore a collection of poetry",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-16",
+    "category": "Genre",
+    "title": "Read a short horror story",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-17",
+    "category": "Genre",
+    "title": "Try a memoir",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-18",
+    "category": "Genre",
+    "title": "Read a work of history",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Genre-19",
+    "category": "Genre",
+    "title": "Explore a graphic novel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Genre Explorer"],
+    "tags": ["genre"]
+  },
+  {
+    "id": "Book Choice-0",
+    "category": "Book Choice",
+    "title": "Choose a book under 200 pages",
+    "difficulty": "Medium",
+    "estimate": "Est. 240–340 min",
+    "packs": ["Surprise Challenges"],
+    "pages": 200,
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-1",
+    "category": "Book Choice",
+    "title": "Choose a book over 400 pages",
+    "difficulty": "Medium",
+    "estimate": "Est. 480–680 min",
+    "packs": ["Surprise Challenges"],
+    "pages": 400,
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-2",
+    "category": "Book Choice",
+    "title": "Read the oldest unread book you own",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-3",
+    "category": "Book Choice",
+    "title": "Pick a book with fewer than 10 chapters",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-4",
+    "category": "Book Choice",
+    "title": "Return to a book you never finished",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-5",
+    "category": "Book Choice",
+    "title": "Choose a book with a one-word title",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-6",
+    "category": "Book Choice",
+    "title": "Pick a book recommended by a friend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-7",
+    "category": "Book Choice",
+    "title": "Read a book by an author new to you",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-8",
+    "category": "Book Choice",
+    "title": "Choose a book from your own shelf",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Book Choice-9",
+    "category": "Book Choice",
+    "title": "Revisit a favorite book",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Surprise Challenges"],
+    "tags": ["book choice"]
+  },
+  {
+    "id": "Experience-0",
+    "category": "Experience",
+    "title": "Read outside for 20 minutes",
+    "difficulty": "Easy",
+    "estimate": "20 min",
+    "seconds": 1200,
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-1",
+    "category": "Experience",
+    "title": "Read without your phone nearby",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-2",
+    "category": "Experience",
+    "title": "Read before going to bed",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-3",
+    "category": "Experience",
+    "title": "Read somewhere you normally do not read",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-4",
+    "category": "Experience",
+    "title": "Complete a silent 30-minute session",
+    "difficulty": "Medium",
+    "estimate": "30 min",
+    "seconds": 1800,
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-5",
+    "category": "Experience",
+    "title": "Read a passage aloud",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-6",
+    "category": "Experience",
+    "title": "Read by a window",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-7",
+    "category": "Experience",
+    "title": "Enjoy a chapter with a warm drink",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-8",
+    "category": "Experience",
+    "title": "Read after a short walk",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Experience-9",
+    "category": "Experience",
+    "title": "Read before opening social media",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Reading Habit", "Quick Challenges"],
+    "tags": ["experience"]
+  },
+  {
+    "id": "Weekend-0",
+    "category": "Weekend",
+    "title": "Read 50 pages this weekend",
+    "difficulty": "Medium",
+    "estimate": "Est. 60–85 min",
+    "packs": ["Weekend Challenges"],
+    "pages": 50,
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-1",
+    "category": "Weekend",
+    "title": "Spend one hour with a book this weekend",
+    "difficulty": "Hard",
+    "estimate": "60 min",
+    "seconds": 3600,
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-2",
+    "category": "Weekend",
+    "title": "Finish a short book this weekend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-3",
+    "category": "Weekend",
+    "title": "Read two chapters on Sunday",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-4",
+    "category": "Weekend",
+    "title": "Start your Saturday with 20 pages",
+    "difficulty": "Easy",
+    "estimate": "Est. 24–34 min",
+    "packs": ["Weekend Challenges"],
+    "pages": 20,
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-5",
+    "category": "Weekend",
+    "title": "Set aside a quiet reading afternoon",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-6",
+    "category": "Weekend",
+    "title": "Explore a local library book",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-7",
+    "category": "Weekend",
+    "title": "Read outside on your day off",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-8",
+    "category": "Weekend",
+    "title": "Enjoy three chapters across the weekend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-9",
+    "category": "Weekend",
+    "title": "Revisit a favorite story this weekend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-10",
+    "category": "Weekend",
+    "title": "Read a chapter before your weekend plans begin",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-11",
+    "category": "Weekend",
+    "title": "Spend 30 minutes reading on Saturday morning",
+    "difficulty": "Medium",
+    "estimate": "30 min",
+    "seconds": 1800,
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-12",
+    "category": "Weekend",
+    "title": "Read 25 pages with your weekend breakfast",
+    "difficulty": "Easy",
+    "estimate": "Est. 30–43 min",
+    "packs": ["Weekend Challenges"],
+    "pages": 25,
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-13",
+    "category": "Weekend",
+    "title": "Choose a short story for Sunday evening",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-14",
+    "category": "Weekend",
+    "title": "Read three poems over the weekend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-15",
+    "category": "Weekend",
+    "title": "Finish the chapter you started during the week",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-16",
+    "category": "Weekend",
+    "title": "Try a new genre on your day off",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-17",
+    "category": "Weekend",
+    "title": "Read a book set somewhere you would like to visit",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-18",
+    "category": "Weekend",
+    "title": "Explore a nonfiction chapter this weekend",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Weekend-19",
+    "category": "Weekend",
+    "title": "Set aside 45 minutes for a peaceful Sunday read",
+    "difficulty": "Medium",
+    "estimate": "45 min",
+    "seconds": 2700,
+    "packs": ["Weekend Challenges"],
+    "tags": ["weekend"]
+  },
+  {
+    "id": "Classic-0",
+    "category": "Classic",
+    "title": "Start a classic you have never read",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-1",
+    "category": "Classic",
+    "title": "Read a chapter of a nineteenth-century novel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-2",
+    "category": "Classic",
+    "title": "Explore a classic short story",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-3",
+    "category": "Classic",
+    "title": "Read a classic from another country",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-4",
+    "category": "Classic",
+    "title": "Revisit a passage from a favorite classic",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-5",
+    "category": "Classic",
+    "title": "Try a classic adventure novel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-6",
+    "category": "Classic",
+    "title": "Read a classic mystery",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-7",
+    "category": "Classic",
+    "title": "Explore a classic play",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-8",
+    "category": "Classic",
+    "title": "Read a classic poem",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-9",
+    "category": "Classic",
+    "title": "Choose a classic under 200 pages",
+    "difficulty": "Medium",
+    "estimate": "Est. 240–340 min",
+    "packs": ["Classic Reading"],
+    "pages": 200,
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-10",
+    "category": "Classic",
+    "title": "Try an ancient myth",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-11",
+    "category": "Classic",
+    "title": "Explore a classic with a memorable heroine",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-12",
+    "category": "Classic",
+    "title": "Read a chapter of a translated classic",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-13",
+    "category": "Classic",
+    "title": "Pick a classic published before 1850",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-14",
+    "category": "Classic",
+    "title": "Try a classic satire",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-15",
+    "category": "Classic",
+    "title": "Read a classic about a journey",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-16",
+    "category": "Classic",
+    "title": "Explore a classic coming-of-age story",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-17",
+    "category": "Classic",
+    "title": "Read a classic set in the countryside",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-18",
+    "category": "Classic",
+    "title": "Choose a classic historical novel",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  },
+  {
+    "id": "Classic-19",
+    "category": "Classic",
+    "title": "Read the opening chapter of a famous classic",
+    "difficulty": "Easy",
+    "estimate": "At your pace",
+    "packs": ["Classic Reading"],
+    "tags": ["classic"]
+  }
+]

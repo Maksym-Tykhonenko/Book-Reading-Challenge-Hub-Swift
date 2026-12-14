@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+REPO_URL="https://github.com/Maksym-Tykhonenko/Book-Reading-Challenge-Hub-Swift.git"
+
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 
 commit_message="${1:-}"
 if [[ -z "$commit_message" ]]; then
-  printf '%s\n' 'Usage: DEPLOY_REPO_URL=<GitHub repository URL> ./deploy.sh "Commit message"' >&2
+  printf '%s\n' 'Usage: ./deploy.sh "Commit message"' >&2
   exit 1
 fi
 
-repo_url="${DEPLOY_REPO_URL:-}"
 if [[ ! -e .git ]]; then
-  : "${repo_url:?Set DEPLOY_REPO_URL to the Book Reading Challenge Hub GitHub repository.}"
   git init -b main
 fi
 
@@ -21,14 +21,13 @@ if [[ "$(git symbolic-ref --quiet --short HEAD || true)" != main ]]; then
 fi
 
 if origin_url="$(git remote get-url origin 2>/dev/null)"; then
-  if [[ -n "$repo_url" && "$repo_url" != "$origin_url" ]]; then
-    printf '%s\n' 'DEPLOY_REPO_URL does not match the existing origin.' >&2
+  if [[ "$REPO_URL" != "$origin_url" ]]; then
+    printf '%s\n' 'REPO_URL does not match the existing origin.' >&2
     exit 1
   fi
 else
-  : "${repo_url:?Set DEPLOY_REPO_URL to the Book Reading Challenge Hub GitHub repository.}"
-  git remote add origin "$repo_url"
-  origin_url="$repo_url"
+  git remote add origin "$REPO_URL"
+  origin_url="$REPO_URL"
 fi
 
 if [[ "$(git remote get-url --push --all origin)" != "$origin_url" ]]; then

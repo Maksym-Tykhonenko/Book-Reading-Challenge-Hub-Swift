@@ -38,17 +38,6 @@ workflows:
             --project "BookReadingChallengeHub.xcodeproj" \
             --scheme "BookReadingChallengeHub"
 
-      - name: Проверяем переменные среды перед публикацией
-        script: |
-          echo "==> Проверяем API-ключи в окружении:"
-
-          if [ -z "$APP_STORE_API_KEY" ] || [ -z "$APP_STORE_KEY_ID" ] || [ -z "$APP_STORE_ISSUER_ID" ]; then
-            echo "🚨 Ошибка: Одна из переменных API отсутствует! Проверьте настройки Codemagic."
-            exit 1
-          else
-            echo "✅ API-ключи найдены!"
-          fi
-
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
@@ -64,8 +53,6 @@ workflows:
           failure: false
 
       app_store_connect:
-        api_key: $APP_STORE_API_KEY
-        key_id: $APP_STORE_KEY_ID
-        issuer_id: $APP_STORE_ISSUER_ID
+        auth: integration
         submit_to_testflight: true
         submit_to_app_store: false

@@ -34,9 +34,24 @@ workflows:
 
       - name: Build ipa for distribution
         script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+
+          latest_build="$(app-store-connect get-latest-build-number "$APP_STORE_APPLE_ID" --platform IOS --all-versions)"
+          case "$latest_build" in
+            ''|None|null) latest_build=0 ;;
+            *[!0-9]*)
+              printf '%s\n' "Expected an integer build number from App Store Connect." >&2
+              exit 1
+              ;;
+          esac
+          next_build=$((10#$latest_build + 1))
+          printf 'Archiving with CFBundleVersion=%s\n' "$next_build"
+
           xcode-project build-ipa \
-            --project "BookReadingChallengeHub.xcodeproj" \
-            --scheme "BookReadingChallengeHub"
+            --project "$XCODE_WORKSPACE" \
+            --scheme "$XCODE_SCHEME" \
+            --archive-xcargs "COMPILER_INDEX_STORE_ENABLE=NO CURRENT_PROJECT_VERSION=$next_build"
 
     artifacts:
       - build/ios/ipa/*.ipa
